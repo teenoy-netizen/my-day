@@ -1,4 +1,4 @@
-# My Day (simple version) - Google Colab
+# My Day - Streamlit app
 # 1. Change the schedule below.  2. Press Run.
 
 # Times use 24-hour format: 13:30 means 1:30 PM
